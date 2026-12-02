@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 德国 (Germany) 01 (家宽) - prime"
+        "🇳🇱 荷兰 (Netherlands) 01 (家宽) - prime",
+        "🇯🇵 日本 (Japan) 02 (家宽) - prime"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 德国 (Germany) 01 (家宽) - prime"
+        "🇳🇱 荷兰 (Netherlands) 01 (家宽) - prime",
+        "🇯🇵 日本 (Japan) 02 (家宽) - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },
