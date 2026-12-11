@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - prime
   type: vmess
-  server: 103.88.232.55
+  server: 103.14.27.207
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,10 +14,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇧🇷 BR 02 - prime
   type: vmess
-  server: 103.14.27.207
+  server: 103.88.232.55
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,7 +28,29 @@ proxies:
   servername: ''
 - name: 🇧🇷 BR 03 - prime
   type: vmess
+  server: 103.88.232.55
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 04 - prime
+  type: vmess
   server: 103.14.27.207
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 05 - prime
+  type: vmess
+  server: 103.88.232.55
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -45,6 +67,8 @@ proxy-groups:
   - 🇧🇷 BR 01 - prime
   - 🇧🇷 BR 02 - prime
   - 🇧🇷 BR 03 - prime
+  - 🇧🇷 BR 04 - prime
+  - 🇧🇷 BR 05 - prime
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,5 +77,7 @@ proxy-groups:
   - 🇧🇷 BR 01 - prime
   - 🇧🇷 BR 02 - prime
   - 🇧🇷 BR 03 - prime
+  - 🇧🇷 BR 04 - prime
+  - 🇧🇷 BR 05 - prime
 rules:
 - MATCH,PROXIES
