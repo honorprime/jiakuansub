@@ -6,16 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 FI 01 - prime",
-        "🇫🇮 FI 02 - prime"
+        "🇱🇻 LV 01 - prime",
+        "🇱🇻 LV 02 - prime"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 FI 01 - prime",
-        "🇫🇮 FI 02 - prime"
+        "🇱🇻 LV 01 - prime",
+        "🇱🇻 LV 02 - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },
