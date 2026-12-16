@@ -14,22 +14,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.82.206.17
 - name: 🇱🇻 LV 02 - prime
   type: vmess
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.17
+  servername: ''
 - name: 🇱🇻 LV 03 - prime
   type: vmess
-  server: 87.82.206.15
-  port: 11371
+  server: 87.82.206.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -48,83 +48,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇻 LV 05 - prime
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 06 - prime
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 07 - prime
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 08 - prime
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 09 - prime
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 10 - prime
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 11 - prime
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -134,13 +57,6 @@ proxy-groups:
   - 🇱🇻 LV 02 - prime
   - 🇱🇻 LV 03 - prime
   - 🇱🇻 LV 04 - prime
-  - 🇱🇻 LV 05 - prime
-  - 🇱🇻 LV 06 - prime
-  - 🇱🇻 LV 07 - prime
-  - 🇱🇻 LV 08 - prime
-  - 🇱🇻 LV 09 - prime
-  - 🇱🇻 LV 10 - prime
-  - 🇱🇻 LV 11 - prime
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -150,12 +66,5 @@ proxy-groups:
   - 🇱🇻 LV 02 - prime
   - 🇱🇻 LV 03 - prime
   - 🇱🇻 LV 04 - prime
-  - 🇱🇻 LV 05 - prime
-  - 🇱🇻 LV 06 - prime
-  - 🇱🇻 LV 07 - prime
-  - 🇱🇻 LV 08 - prime
-  - 🇱🇻 LV 09 - prime
-  - 🇱🇻 LV 10 - prime
-  - 🇱🇻 LV 11 - prime
 rules:
 - MATCH,PROXIES
