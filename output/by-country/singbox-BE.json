@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇪 BE 01 - prime",
+        "🇧🇪 BE 02 - prime",
+        "🇧🇪 BE 03 - prime",
+        "🇧🇪 BE 04 - prime",
+        "🇧🇪 BE 05 - prime",
+        "🇧🇪 BE 06 - prime",
+        "🇧🇪 BE 07 - prime",
+        "🇧🇪 BE 08 - prime",
+        "🇧🇪 BE 09 - prime",
+        "🇧🇪 BE 10 - prime",
+        "🇧🇪 BE 11 - prime",
+        "🇧🇪 BE 12 - prime",
+        "🇧🇪 BE 13 - prime",
+        "🇧🇪 BE 14 - prime",
+        "🇧🇪 BE 15 - prime",
+        "🇧🇪 BE 16 - prime"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇪 BE 01 - prime",
+        "🇧🇪 BE 02 - prime",
+        "🇧🇪 BE 03 - prime",
+        "🇧🇪 BE 04 - prime",
+        "🇧🇪 BE 05 - prime",
+        "🇧🇪 BE 06 - prime",
+        "🇧🇪 BE 07 - prime",
+        "🇧🇪 BE 08 - prime",
+        "🇧🇪 BE 09 - prime",
+        "🇧🇪 BE 10 - prime",
+        "🇧🇪 BE 11 - prime",
+        "🇧🇪 BE 12 - prime",
+        "🇧🇪 BE 13 - prime",
+        "🇧🇪 BE 14 - prime",
+        "🇧🇪 BE 15 - prime",
+        "🇧🇪 BE 16 - prime"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
