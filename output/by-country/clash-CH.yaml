@@ -6,88 +6,217 @@ log-level: info
 proxies:
 - name: 🇨🇭 CH 01 - prime
   type: ss
-  server: 79.127.184.118
+  server: 79.127.184.104
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 02 - prime
   type: ss
-  server: 23.166.88.3
+  server: 186.190.215.124
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 03 - prime
-  type: ss
-  server: 23.166.88.127
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 186.190.215.237
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇭 CH 04 - prime
-  type: ss
-  server: 178.94.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 05 - prime
-  type: ss
-  server: 79.127.184.75
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 06 - prime
   type: ss
   server: 23.166.88.65
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 07 - prime
+- name: 🇨🇭 CH 05 - prime
   type: ss
   server: 23.166.88.147
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 08 - prime
+- name: 🇨🇭 CH 06 - prime
+  type: ss
+  server: 186.190.215.60
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 07 - prime
   type: ss
   server: 186.190.215.207
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇨🇭 CH 08 - prime
+  type: vmess
+  server: 178.83.209.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇨🇭 CH 09 - prime
-  type: ss
-  server: 23.166.88.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 23.166.88.92
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 23.166.88.92
 - name: 🇨🇭 CH 10 - prime
-  type: ss
-  server: 79.127.184.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 23.166.88.92
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 23.166.88.92
 - name: 🇨🇭 CH 11 - prime
   type: ss
-  server: 82.153.233.45
+  server: 79.127.184.118
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 12 - prime
   type: ss
+  server: 23.166.88.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 13 - prime
+  type: ss
+  server: 186.190.215.177
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 14 - prime
+  type: ss
+  server: 208.69.78.133
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+  udp: true
+- name: 🇨🇭 CH 15 - prime
+  type: ss
   server: 186.190.215.207
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇨🇭 CH 16 - prime
+  type: vmess
+  server: 23.166.88.92
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇭 CH 17 - prime
+  type: ss
+  server: 82.153.233.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 18 - prime
+  type: ss
+  server: 23.166.88.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 19 - prime
+  type: ss
+  server: 149.50.214.5
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 20 - prime
+  type: ss
+  server: 178.94.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 21 - prime
+  type: ss
+  server: 23.166.88.3
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 22 - prime
+  type: ss
+  server: 186.190.215.177
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 23 - prime
+  type: ss
+  server: 79.127.184.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 24 - prime
+  type: ss
+  server: 82.153.233.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 25 - prime
+  type: ss
+  server: 186.190.215.60
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 26 - prime
+  type: ss
+  server: 79.127.184.116
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 27 - prime
+  type: vmess
+  server: 23.166.88.92
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 23.166.88.92
 proxy-groups:
 - name: PROXIES
   type: select
@@ -105,6 +234,21 @@ proxy-groups:
   - 🇨🇭 CH 10 - prime
   - 🇨🇭 CH 11 - prime
   - 🇨🇭 CH 12 - prime
+  - 🇨🇭 CH 13 - prime
+  - 🇨🇭 CH 14 - prime
+  - 🇨🇭 CH 15 - prime
+  - 🇨🇭 CH 16 - prime
+  - 🇨🇭 CH 17 - prime
+  - 🇨🇭 CH 18 - prime
+  - 🇨🇭 CH 19 - prime
+  - 🇨🇭 CH 20 - prime
+  - 🇨🇭 CH 21 - prime
+  - 🇨🇭 CH 22 - prime
+  - 🇨🇭 CH 23 - prime
+  - 🇨🇭 CH 24 - prime
+  - 🇨🇭 CH 25 - prime
+  - 🇨🇭 CH 26 - prime
+  - 🇨🇭 CH 27 - prime
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -122,5 +266,20 @@ proxy-groups:
   - 🇨🇭 CH 10 - prime
   - 🇨🇭 CH 11 - prime
   - 🇨🇭 CH 12 - prime
+  - 🇨🇭 CH 13 - prime
+  - 🇨🇭 CH 14 - prime
+  - 🇨🇭 CH 15 - prime
+  - 🇨🇭 CH 16 - prime
+  - 🇨🇭 CH 17 - prime
+  - 🇨🇭 CH 18 - prime
+  - 🇨🇭 CH 19 - prime
+  - 🇨🇭 CH 20 - prime
+  - 🇨🇭 CH 21 - prime
+  - 🇨🇭 CH 22 - prime
+  - 🇨🇭 CH 23 - prime
+  - 🇨🇭 CH 24 - prime
+  - 🇨🇭 CH 25 - prime
+  - 🇨🇭 CH 26 - prime
+  - 🇨🇭 CH 27 - prime
 rules:
 - MATCH,PROXIES

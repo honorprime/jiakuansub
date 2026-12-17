@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - prime"
+        "🇱🇹 LT 01 - prime",
+        "🇱🇹 LT 02 - prime",
+        "🇱🇹 LT 03 - prime",
+        "🇱🇹 LT 04 - prime"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - prime"
+        "🇱🇹 LT 01 - prime",
+        "🇱🇹 LT 02 - prime",
+        "🇱🇹 LT 03 - prime",
+        "🇱🇹 LT 04 - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },
