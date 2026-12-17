@@ -6,14 +6,30 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - prime"
+        "🇧🇩 BD 01 - prime",
+        "🇧🇩 BD 02 - prime",
+        "🇧🇩 BD 03 - prime",
+        "🇧🇩 BD 04 - prime",
+        "🇧🇩 BD 05 - prime",
+        "🇧🇩 BD 06 - prime",
+        "🇧🇩 BD 07 - prime",
+        "🇧🇩 BD 08 - prime",
+        "🇧🇩 BD 09 - prime"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - prime"
+        "🇧🇩 BD 01 - prime",
+        "🇧🇩 BD 02 - prime",
+        "🇧🇩 BD 03 - prime",
+        "🇧🇩 BD 04 - prime",
+        "🇧🇩 BD 05 - prime",
+        "🇧🇩 BD 06 - prime",
+        "🇧🇩 BD 07 - prime",
+        "🇧🇩 BD 08 - prime",
+        "🇧🇩 BD 09 - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },
