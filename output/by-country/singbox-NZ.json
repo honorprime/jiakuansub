@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇿 NZ 01 - prime"
+        "🇳🇿 NZ 01 - prime",
+        "🇳🇿 NZ 02 - prime",
+        "🇳🇿 NZ 03 - prime",
+        "🇳🇿 NZ 04 - prime"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇿 NZ 01 - prime"
+        "🇳🇿 NZ 01 - prime",
+        "🇳🇿 NZ 02 - prime",
+        "🇳🇿 NZ 03 - prime",
+        "🇳🇿 NZ 04 - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },

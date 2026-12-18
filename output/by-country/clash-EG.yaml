@@ -6,8 +6,52 @@ log-level: info
 proxies:
 - name: 🇪🇬 EG 01 - prime
   type: vmess
+  server: 87.83.235.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.83.235.15
+- name: 🇪🇬 EG 02 - prime
+  type: vmess
   server: 87.83.235.8
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇪🇬 EG 03 - prime
+  type: vmess
+  server: 87.83.235.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇪🇬 EG 04 - prime
+  type: vmess
+  server: 87.83.235.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.83.235.15
+- name: 🇪🇬 EG 05 - prime
+  type: vmess
+  server: 87.83.235.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -21,11 +65,19 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇪🇬 EG 01 - prime
+  - 🇪🇬 EG 02 - prime
+  - 🇪🇬 EG 03 - prime
+  - 🇪🇬 EG 04 - prime
+  - 🇪🇬 EG 05 - prime
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇪🇬 EG 01 - prime
+  - 🇪🇬 EG 02 - prime
+  - 🇪🇬 EG 03 - prime
+  - 🇪🇬 EG 04 - prime
+  - 🇪🇬 EG 05 - prime
 rules:
 - MATCH,PROXIES
