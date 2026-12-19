@@ -7,7 +7,9 @@
       "outbounds": [
         "auto",
         "🇸🇨 SC 01 - prime",
-        "🇸🇨 SC 02 - prime"
+        "🇸🇨 SC 02 - prime",
+        "🇸🇨 SC 03 - prime",
+        "🇸🇨 SC 04 - prime"
       ]
     },
     {
@@ -15,7 +17,9 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇨 SC 01 - prime",
-        "🇸🇨 SC 02 - prime"
+        "🇸🇨 SC 02 - prime",
+        "🇸🇨 SC 03 - prime",
+        "🇸🇨 SC 04 - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },
