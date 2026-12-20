@@ -7,7 +7,9 @@
       "outbounds": [
         "auto",
         "🇩🇰 DK 01 - prime",
-        "🇩🇰 DK 02 - prime"
+        "🇩🇰 DK 02 - prime",
+        "🇩🇰 DK 03 - prime",
+        "🇩🇰 DK 04 - prime"
       ]
     },
     {
@@ -15,7 +17,9 @@
       "tag": "auto",
       "outbounds": [
         "🇩🇰 DK 01 - prime",
-        "🇩🇰 DK 02 - prime"
+        "🇩🇰 DK 02 - prime",
+        "🇩🇰 DK 03 - prime",
+        "🇩🇰 DK 04 - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },
