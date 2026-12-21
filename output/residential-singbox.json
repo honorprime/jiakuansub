@@ -6,16 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - prime",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - prime"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - prime",
+        "🇺🇸 美国 (United States) 02 (家宽) - prime"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - prime",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - prime"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - prime",
+        "🇺🇸 美国 (United States) 02 (家宽) - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },

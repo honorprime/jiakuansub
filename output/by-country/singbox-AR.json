@@ -7,7 +7,10 @@
       "outbounds": [
         "auto",
         "🇦🇷 AR 01 - prime",
-        "🇦🇷 AR 02 - prime"
+        "🇦🇷 AR 02 - prime",
+        "🇦🇷 AR 03 - prime",
+        "🇦🇷 AR 04 - prime",
+        "🇦🇷 AR 05 - prime"
       ]
     },
     {
@@ -15,7 +18,10 @@
       "tag": "auto",
       "outbounds": [
         "🇦🇷 AR 01 - prime",
-        "🇦🇷 AR 02 - prime"
+        "🇦🇷 AR 02 - prime",
+        "🇦🇷 AR 03 - prime",
+        "🇦🇷 AR 04 - prime",
+        "🇦🇷 AR 05 - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },

@@ -6,24 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇱 AL 01 - prime",
-        "🇦🇱 AL 02 - prime",
-        "🇦🇱 AL 03 - prime",
-        "🇦🇱 AL 04 - prime",
-        "🇦🇱 AL 05 - prime",
-        "🇦🇱 AL 06 - prime"
+        "🇦🇱 AL 01 - prime"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇱 AL 01 - prime",
-        "🇦🇱 AL 02 - prime",
-        "🇦🇱 AL 03 - prime",
-        "🇦🇱 AL 04 - prime",
-        "🇦🇱 AL 05 - prime",
-        "🇦🇱 AL 06 - prime"
+        "🇦🇱 AL 01 - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },
