@@ -17,19 +17,19 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 02 - prime
   type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇧🇩 BD 03 - prime
   type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,8 +39,8 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 04 - prime
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -50,8 +50,8 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 05 - prime
   type: vmess
-  server: 155.117.215.17
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -61,17 +61,6 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 06 - prime
   type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇧🇩 BD 07 - prime
-  type: vmess
   server: 155.117.215.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -81,25 +70,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇩 BD 08 - prime
-  type: ss
-  server: 155.117.215.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇩 BD 09 - prime
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 10 - prime
+- name: 🇧🇩 BD 07 - prime
   type: vmess
   server: 155.117.215.15
   port: 11371
@@ -110,13 +81,42 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇧🇩 BD 11 - prime
+- name: 🇧🇩 BD 08 - prime
+  type: ss
+  server: 155.117.215.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇩 BD 09 - prime
   type: ss
   server: 155.117.215.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇧🇩 BD 10 - prime
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇩 BD 11 - prime
+  type: vmess
+  server: 155.117.215.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇧🇩 BD 12 - prime
   type: vmess
   server: 155.117.215.15
@@ -130,7 +130,7 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 13 - prime
   type: vmess
-  server: 155.117.215.8
+  server: 155.117.215.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -140,16 +140,20 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇩 BD 14 - prime
-  type: ss
-  server: 155.117.215.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 155.117.215.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇧🇩 BD 15 - prime
   type: vmess
-  server: 155.117.215.17
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -157,39 +161,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇩 BD 16 - prime
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 17 - prime
-  type: vmess
-  server: 155.117.215.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 18 - prime
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -210,9 +181,6 @@ proxy-groups:
   - 🇧🇩 BD 13 - prime
   - 🇧🇩 BD 14 - prime
   - 🇧🇩 BD 15 - prime
-  - 🇧🇩 BD 16 - prime
-  - 🇧🇩 BD 17 - prime
-  - 🇧🇩 BD 18 - prime
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -233,8 +201,5 @@ proxy-groups:
   - 🇧🇩 BD 13 - prime
   - 🇧🇩 BD 14 - prime
   - 🇧🇩 BD 15 - prime
-  - 🇧🇩 BD 16 - prime
-  - 🇧🇩 BD 17 - prime
-  - 🇧🇩 BD 18 - prime
 rules:
 - MATCH,PROXIES
