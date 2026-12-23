@@ -33,28 +33,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇪🇪 EE 04 - prime
-  type: vmess
-  server: 158.173.197.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.197.8
-- name: 🇪🇪 EE 05 - prime
-  type: vmess
-  server: 158.173.197.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.197.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -63,8 +41,6 @@ proxy-groups:
   - 🇪🇪 EE 01 - prime
   - 🇪🇪 EE 02 - prime
   - 🇪🇪 EE 03 - prime
-  - 🇪🇪 EE 04 - prime
-  - 🇪🇪 EE 05 - prime
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -73,7 +49,5 @@ proxy-groups:
   - 🇪🇪 EE 01 - prime
   - 🇪🇪 EE 02 - prime
   - 🇪🇪 EE 03 - prime
-  - 🇪🇪 EE 04 - prime
-  - 🇪🇪 EE 05 - prime
 rules:
 - MATCH,PROXIES
