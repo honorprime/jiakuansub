@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR 01 - prime"
+        "🇹🇲 TM 01 - prime",
+        "🇹🇲 TM 02 - prime",
+        "🇹🇲 TM 03 - prime",
+        "🇹🇲 TM 04 - prime"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01 - prime"
+        "🇹🇲 TM 01 - prime",
+        "🇹🇲 TM 02 - prime",
+        "🇹🇲 TM 03 - prime",
+        "🇹🇲 TM 04 - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },
