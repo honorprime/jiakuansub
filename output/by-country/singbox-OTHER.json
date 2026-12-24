@@ -8,7 +8,10 @@
         "auto",
         "🌐 其他地区 (Other) 01 - prime",
         "🌐 其他地区 (Other) 02 - prime",
-        "🌐 其他地区 (Other) 03 - prime"
+        "🌐 其他地区 (Other) 03 - prime",
+        "🌐 其他地区 (Other) 04 - prime",
+        "🌐 其他地区 (Other) 05 - prime",
+        "🌐 其他地区 (Other) 06 - prime"
       ]
     },
     {
@@ -17,7 +20,10 @@
       "outbounds": [
         "🌐 其他地区 (Other) 01 - prime",
         "🌐 其他地区 (Other) 02 - prime",
-        "🌐 其他地区 (Other) 03 - prime"
+        "🌐 其他地区 (Other) 03 - prime",
+        "🌐 其他地区 (Other) 04 - prime",
+        "🌐 其他地区 (Other) 05 - prime",
+        "🌐 其他地区 (Other) 06 - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },
