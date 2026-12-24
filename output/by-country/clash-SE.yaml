@@ -6,6 +6,78 @@ log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - prime
   type: vmess
+  server: 151.247.88.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 02 - prime
+  type: ss
+  server: 46.246.98.155
+  port: 44013
+  cipher: chacha20-ietf-poly1305
+  password: C18xZzLLidINcA02DYVMgH
+  udp: true
+- name: 🇸🇪 SE 03 - prime
+  type: ss
+  server: 45.159.13.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 04 - prime
+  type: vmess
+  server: 151.247.88.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 05 - prime
+  type: vmess
+  server: 151.247.88.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.24
+- name: 🇸🇪 SE 06 - prime
+  type: vmess
+  server: 62.93.166.174
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 62.93.166.174
+- name: 🇸🇪 SE 07 - prime
+  type: vless
+  server: 13.63.224.148
+  port: 443
+  uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws20-a6b4.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
+    headers:
+      Host: 13.63.224.148
+- name: 🇸🇪 SE 08 - prime
+  type: vmess
   server: 151.247.88.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,9 +87,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.247.88.15
-- name: 🇸🇪 SE 02 - prime
+- name: 🇸🇪 SE 09 - prime
   type: vmess
-  server: 151.247.88.53
+  server: 151.247.88.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -26,14 +98,86 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇸🇪 SE 03 - prime
+- name: 🇸🇪 SE 10 - prime
+  type: vmess
+  server: 151.247.88.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.69
+- name: 🇸🇪 SE 11 - prime
+  type: vless
+  server: 109.120.155.155
+  port: 444
+  uuid: 99ab6748-3d57-4562-9451-843c15960b9b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+- name: 🇸🇪 SE 12 - prime
+  type: vmess
+  server: 151.247.88.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 13 - prime
+  type: vmess
+  server: 151.247.88.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 14 - prime
+  type: vmess
+  server: 151.247.88.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 15 - prime
   type: ss
-  server: 151.247.88.63
+  server: 151.247.88.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 04 - prime
+- name: 🇸🇪 SE 16 - prime
+  type: ss
+  server: 151.247.88.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 17 - prime
+  type: ss
+  server: 138.199.55.226
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 18 - prime
   type: vmess
   server: 151.247.88.87
   port: 11371
@@ -44,9 +188,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 05 - prime
+- name: 🇸🇪 SE 19 - prime
   type: vmess
-  server: 151.247.88.15
+  server: 151.247.88.78
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -54,33 +198,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.88.15
-- name: 🇸🇪 SE 06 - prime
-  type: vmess
-  server: 151.247.88.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 07 - prime
-  type: vless
-  server: 104.21.84.217
-  port: 443
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ws.holograms.media
-  network: ws
-  ws-opts:
-    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: ws.holograms.media
-- name: 🇸🇪 SE 08 - prime
+  servername: 151.247.88.78
+- name: 🇸🇪 SE 20 - prime
   type: vmess
   server: 62.93.166.184
   port: 1270
@@ -90,8 +209,41 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 21 - prime
+  type: vmess
+  server: 151.247.88.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.60
+- name: 🇸🇪 SE 22 - prime
+  type: vmess
+  server: 45.159.13.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 09 - prime
+- name: 🇸🇪 SE 23 - prime
+  type: vmess
+  server: 151.247.88.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.33
+- name: 🇸🇪 SE 24 - prime
   type: vmess
   server: 138.199.55.230
   port: 1270
@@ -102,23 +254,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇸🇪 SE 10 - prime
-  type: ss
-  server: 151.247.88.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 11 - prime
-  type: ss
-  server: 151.247.88.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 12 - prime
+- name: 🇸🇪 SE 25 - prime
   type: vmess
-  server: 138.199.55.236
+  server: 151.247.88.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -126,62 +264,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 13 - prime
-  type: ss
-  server: 151.247.88.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 14 - prime
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 15 - prime
-  type: vless
-  server: 56.228.123.231
-  port: 443
-  uuid: ad3db5b6-8a0d-40f1-a5de-ccabc4673fec
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws56-010d.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=kfakbac0oj2hswg6rnqde5rddvgkfpi2oc0nl8jln1lmb1g5yff3za28v0y1ht0c
-    headers:
-      Host: aws56-010d.ir-learn.com
-- name: 🇸🇪 SE 16 - prime
-  type: vmess
-  server: 62.93.166.148
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 17 - prime
-  type: vmess
-  server: 151.247.88.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 18 - prime
+  servername: 151.247.88.42
+- name: 🇸🇪 SE 26 - prime
   type: vless
   server: aws20-a6b4.ir-learn.com
   port: 443
@@ -195,9 +279,9 @@ proxies:
     path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
     headers:
       Host: aws20-a6b4.ir-learn.com
-- name: 🇸🇪 SE 19 - prime
+- name: 🇸🇪 SE 27 - prime
   type: vmess
-  server: 45.159.13.8
+  server: 151.247.88.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -205,17 +289,28 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 20 - prime
+  servername: 151.247.88.8
+- name: 🇸🇪 SE 28 - prime
+  type: vmess
+  server: 151.247.88.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 29 - prime
   type: ss
-  server: 45.159.13.9
+  server: 138.199.55.243
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 21 - prime
+- name: 🇸🇪 SE 30 - prime
   type: vmess
-  server: 62.93.166.180
+  server: 151.247.88.51
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -223,21 +318,68 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 22 - prime
+  servername: 151.247.88.51
+- name: 🇸🇪 SE 31 - prime
+  type: vmess
+  server: 151.247.88.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 32 - prime
+  type: vmess
+  server: 151.247.88.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 33 - prime
+  type: vless
+  server: 89.22.224.146
+  port: 43788
+  uuid: 6fbd9bd1-ccd4-4e2f-a918-a0f871965763
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+- name: 🇸🇪 SE 34 - prime
   type: ss
-  server: 138.199.55.243
+  server: 45.159.13.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 23 - prime
+- name: 🇸🇪 SE 35 - prime
   type: ss
-  server: 46.246.98.155
-  port: 44013
-  cipher: chacha20-ietf-poly1305
-  password: C18xZzLLidINcA02DYVMgH
+  server: 151.247.88.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇸🇪 SE 36 - prime
+  type: vmess
+  server: 151.247.88.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -266,6 +408,19 @@ proxy-groups:
   - 🇸🇪 SE 21 - prime
   - 🇸🇪 SE 22 - prime
   - 🇸🇪 SE 23 - prime
+  - 🇸🇪 SE 24 - prime
+  - 🇸🇪 SE 25 - prime
+  - 🇸🇪 SE 26 - prime
+  - 🇸🇪 SE 27 - prime
+  - 🇸🇪 SE 28 - prime
+  - 🇸🇪 SE 29 - prime
+  - 🇸🇪 SE 30 - prime
+  - 🇸🇪 SE 31 - prime
+  - 🇸🇪 SE 32 - prime
+  - 🇸🇪 SE 33 - prime
+  - 🇸🇪 SE 34 - prime
+  - 🇸🇪 SE 35 - prime
+  - 🇸🇪 SE 36 - prime
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -294,5 +449,18 @@ proxy-groups:
   - 🇸🇪 SE 21 - prime
   - 🇸🇪 SE 22 - prime
   - 🇸🇪 SE 23 - prime
+  - 🇸🇪 SE 24 - prime
+  - 🇸🇪 SE 25 - prime
+  - 🇸🇪 SE 26 - prime
+  - 🇸🇪 SE 27 - prime
+  - 🇸🇪 SE 28 - prime
+  - 🇸🇪 SE 29 - prime
+  - 🇸🇪 SE 30 - prime
+  - 🇸🇪 SE 31 - prime
+  - 🇸🇪 SE 32 - prime
+  - 🇸🇪 SE 33 - prime
+  - 🇸🇪 SE 34 - prime
+  - 🇸🇪 SE 35 - prime
+  - 🇸🇪 SE 36 - prime
 rules:
 - MATCH,PROXIES

@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - prime"
+        "🌐 其他地区 (Other) 01 - prime",
+        "🌐 其他地区 (Other) 02 - prime",
+        "🌐 其他地区 (Other) 03 - prime"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - prime"
+        "🌐 其他地区 (Other) 01 - prime",
+        "🌐 其他地区 (Other) 02 - prime",
+        "🌐 其他地区 (Other) 03 - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },

@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇪 PE 01 - prime"
+        "🇵🇪 PE 01 - prime",
+        "🇵🇪 PE 02 - prime",
+        "🇵🇪 PE 03 - prime"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇪 PE 01 - prime"
+        "🇵🇪 PE 01 - prime",
+        "🇵🇪 PE 02 - prime",
+        "🇵🇪 PE 03 - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },
