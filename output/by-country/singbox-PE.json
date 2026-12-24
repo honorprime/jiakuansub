@@ -7,9 +7,7 @@
       "outbounds": [
         "auto",
         "🇵🇪 PE 01 - prime",
-        "🇵🇪 PE 02 - prime",
-        "🇵🇪 PE 03 - prime",
-        "🇵🇪 PE 04 - prime"
+        "🇵🇪 PE 02 - prime"
       ]
     },
     {
@@ -17,9 +15,7 @@
       "tag": "auto",
       "outbounds": [
         "🇵🇪 PE 01 - prime",
-        "🇵🇪 PE 02 - prime",
-        "🇵🇪 PE 03 - prime",
-        "🇵🇪 PE 04 - prime"
+        "🇵🇪 PE 02 - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },
