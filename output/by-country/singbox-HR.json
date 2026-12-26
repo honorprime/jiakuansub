@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇷 HR 01 - prime"
+        "🇭🇷 HR 01 - prime",
+        "🇭🇷 HR 02 - prime",
+        "🇭🇷 HR 03 - prime",
+        "🇭🇷 HR 04 - prime"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇷 HR 01 - prime"
+        "🇭🇷 HR 01 - prime",
+        "🇭🇷 HR 02 - prime",
+        "🇭🇷 HR 03 - prime",
+        "🇭🇷 HR 04 - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },
