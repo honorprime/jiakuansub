@@ -6,35 +6,37 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - prime
   type: vless
-  server: www.npmjs.com
+  server: 104.21.0.1
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /
+    path: /tyxyws
     headers:
-      Host: xx.jimobenpao.com
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - prime
-  type: vless
-  server: 104.17.145.43
-  port: 8443
-  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+  type: vmess
+  server: 172.67.187.145
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: uk.safebridge.ir
+  servername: vmess.lbw666.dpdns.org
   network: ws
   ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /ws
     headers:
-      Host: uk.safebridge.ir
+      Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 (Other) 03 - prime
   type: vless
-  server: 104.21.89.251
+  server: 104.19.149.171
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -46,6 +48,150 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 04 - prime
+  type: vless
+  server: 104.19.34.37
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 05 - prime
+  type: vless
+  server: 188.114.99.0
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 06 - prime
+  type: vless
+  server: 104.20.28.233
+  port: 443
+  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: e33xr.qzz.io
+  network: ws
+  ws-opts:
+    path: /id-amz
+    headers:
+      Host: e33xr.qzz.io
+- name: 🌐 其他地区 (Other) 07 - prime
+  type: vless
+  server: bestcf.030101.xyz
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 08 - prime
+  type: vless
+  server: 104.21.34.106
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 09 - prime
+  type: vmess
+  server: 188.114.96.3
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 10 - prime
+  type: vmess
+  server: 172.67.156.116
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vmess.lbw666.dpdns.org
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 11 - prime
+  type: vless
+  server: 172.67.161.104
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 12 - prime
+  type: vless
+  server: 172.64.145.110
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 13 - prime
+  type: vless
+  server: 104.16.230.132
+  port: 443
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: lay-prairie-corporation-lines.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /AXiiovrXQp
+    headers:
+      Host: lay-prairie-corporation-lines.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -54,6 +200,16 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - prime
   - 🌐 其他地区 (Other) 02 - prime
   - 🌐 其他地区 (Other) 03 - prime
+  - 🌐 其他地区 (Other) 04 - prime
+  - 🌐 其他地区 (Other) 05 - prime
+  - 🌐 其他地区 (Other) 06 - prime
+  - 🌐 其他地区 (Other) 07 - prime
+  - 🌐 其他地区 (Other) 08 - prime
+  - 🌐 其他地区 (Other) 09 - prime
+  - 🌐 其他地区 (Other) 10 - prime
+  - 🌐 其他地区 (Other) 11 - prime
+  - 🌐 其他地区 (Other) 12 - prime
+  - 🌐 其他地区 (Other) 13 - prime
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +218,15 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - prime
   - 🌐 其他地区 (Other) 02 - prime
   - 🌐 其他地区 (Other) 03 - prime
+  - 🌐 其他地区 (Other) 04 - prime
+  - 🌐 其他地区 (Other) 05 - prime
+  - 🌐 其他地区 (Other) 06 - prime
+  - 🌐 其他地区 (Other) 07 - prime
+  - 🌐 其他地区 (Other) 08 - prime
+  - 🌐 其他地区 (Other) 09 - prime
+  - 🌐 其他地区 (Other) 10 - prime
+  - 🌐 其他地区 (Other) 11 - prime
+  - 🌐 其他地区 (Other) 12 - prime
+  - 🌐 其他地区 (Other) 13 - prime
 rules:
 - MATCH,PROXIES
