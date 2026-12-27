@@ -28,18 +28,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - prime
   type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 04 - prime
-  type: vmess
-  server: 136.176.200.8
+  server: 136.176.200.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -48,6 +37,19 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - prime
+  type: vless
+  server: 156.245.236.104
+  port: 59317
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /adac6223
+    headers:
+      Host: 156.245.236.104
 - name: 🇹🇼 中国台湾 (Taiwan) 05 - prime
   type: vmess
   server: 136.176.200.6
@@ -61,7 +63,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 06 - prime
   type: vmess
-  server: 136.176.200.17
+  server: 136.176.200.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -69,7 +71,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 07 - prime
   type: vmess
   server: 136.176.200.6
@@ -80,10 +82,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 08 - prime
   type: vmess
-  server: 136.176.200.17
+  server: 136.176.200.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -91,7 +93,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 09 - prime
   type: vmess
   server: 136.176.200.6
@@ -105,6 +107,17 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 10 - prime
   type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 11 - prime
+  type: vmess
   server: 136.176.200.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -114,20 +127,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 11 - prime
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 12 - prime
   type: vmess
-  server: 136.176.200.8
+  server: 136.176.200.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -138,7 +140,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 13 - prime
   type: vmess
-  server: 136.176.200.8
+  server: 136.176.200.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -146,25 +148,25 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 14 - prime
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 15 - prime
   type: ss
-  server: 136.176.200.9
+  server: 136.176.200.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇹🇼 中国台湾 (Taiwan) 15 - prime
-  type: vmess
-  server: 136.176.200.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 16 - prime
   type: vmess
   server: 136.176.200.6
@@ -189,7 +191,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 18 - prime
   type: vmess
-  server: 136.176.200.17
+  server: 136.176.200.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -197,7 +199,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 19 - prime
   type: vmess
   server: 136.176.200.17
@@ -208,7 +210,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 20 - prime
   type: vmess
   server: 136.176.200.8
@@ -230,22 +232,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 22 - prime
-  type: ss
-  server: 136.176.200.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 23 - prime
-  type: ss
-  server: 136.176.200.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇼 中国台湾 (Taiwan) 24 - prime
   type: vmess
   server: 136.176.200.15
   port: 11371
@@ -255,18 +254,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 25 - prime
-  type: vmess
-  server: 136.176.200.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -295,8 +283,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 21 - prime
   - 🇹🇼 中国台湾 (Taiwan) 22 - prime
   - 🇹🇼 中国台湾 (Taiwan) 23 - prime
-  - 🇹🇼 中国台湾 (Taiwan) 24 - prime
-  - 🇹🇼 中国台湾 (Taiwan) 25 - prime
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -325,7 +311,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 21 - prime
   - 🇹🇼 中国台湾 (Taiwan) 22 - prime
   - 🇹🇼 中国台湾 (Taiwan) 23 - prime
-  - 🇹🇼 中国台湾 (Taiwan) 24 - prime
-  - 🇹🇼 中国台湾 (Taiwan) 25 - prime
 rules:
 - MATCH,PROXIES
