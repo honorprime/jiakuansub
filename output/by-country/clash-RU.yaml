@@ -15,6 +15,27 @@ proxies:
   servername: oecxdhvdfbmwptoldi.fcloudservices.lat
 - name: 🇷🇺 俄罗斯 (Russia) 02 - prime
   type: vless
+  server: 91.215.42.128
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.dobrotogether.fun
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
+- name: 🇷🇺 俄罗斯 (Russia) 03 - prime
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 04 - prime
+  type: vless
   server: 95.129.236.176
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
@@ -27,7 +48,7 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
-- name: 🇷🇺 俄罗斯 (Russia) 03 - prime
+- name: 🇷🇺 俄罗斯 (Russia) 05 - prime
   type: vless
   server: 91.215.42.128
   port: 443
@@ -41,57 +62,28 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 04 - prime
-  type: vless
-  server: cdn.dobrotogether.fun
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.dobrotogether.fun
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 05 - prime
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 06 - prime
-  type: vmess
-  server: 136.176.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇷🇺 俄罗斯 (Russia) 07 - prime
-  type: vmess
-  server: 136.176.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 136.176.124.8
-- name: 🇷🇺 俄罗斯 (Russia) 08 - prime
   type: ss
   server: 136.176.124.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 09 - prime
+- name: 🇷🇺 俄罗斯 (Russia) 07 - prime
+  type: vless
+  server: 66.81.247.6
+  port: 2087
+  uuid: 51162c7a-c289-4a6a-abdb-6629f9b515cf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: m082LfbBWbeU.p4o6qdV1HU.WorkErS.dEV
+- name: 🇷🇺 俄罗斯 (Russia) 08 - prime
   type: vmess
   server: 136.176.124.8
   port: 1270
@@ -102,17 +94,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇷🇺 俄罗斯 (Russia) 10 - prime
-  type: vmess
-  server: 136.176.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 136.176.124.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -126,8 +107,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - prime
   - 🇷🇺 俄罗斯 (Russia) 07 - prime
   - 🇷🇺 俄罗斯 (Russia) 08 - prime
-  - 🇷🇺 俄罗斯 (Russia) 09 - prime
-  - 🇷🇺 俄罗斯 (Russia) 10 - prime
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -141,7 +120,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - prime
   - 🇷🇺 俄罗斯 (Russia) 07 - prime
   - 🇷🇺 俄罗斯 (Russia) 08 - prime
-  - 🇷🇺 俄罗斯 (Russia) 09 - prime
-  - 🇷🇺 俄罗斯 (Russia) 10 - prime
 rules:
 - MATCH,PROXIES
