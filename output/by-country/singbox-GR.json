@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇷 GR 01 - prime"
+        "🇬🇷 GR 01 - prime",
+        "🇬🇷 GR 02 - prime",
+        "🇬🇷 GR 03 - prime",
+        "🇬🇷 GR 04 - prime",
+        "🇬🇷 GR 05 - prime"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇷 GR 01 - prime"
+        "🇬🇷 GR 01 - prime",
+        "🇬🇷 GR 02 - prime",
+        "🇬🇷 GR 03 - prime",
+        "🇬🇷 GR 04 - prime",
+        "🇬🇷 GR 05 - prime"
       ],
       "url": "https://www.google.com/generate_204"
     },
