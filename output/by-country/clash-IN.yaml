@@ -14,10 +14,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇮🇳 印度 (India) 02 - prime
   type: vmess
-  server: 155.117.141.6
+  server: 155.117.141.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,22 +25,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 03 - prime
   type: vmess
-  server: 152.67.8.205
-  port: 80
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  server: 155.117.141.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: None
+  servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 04 - prime
   type: vmess
   server: 155.117.141.8
@@ -65,7 +61,7 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 06 - prime
   type: vmess
-  server: 155.117.141.15
+  server: 155.117.141.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -76,7 +72,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 07 - prime
   type: vmess
-  server: 155.117.141.6
+  server: 155.117.141.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -84,10 +80,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇳 印度 (India) 08 - prime
   type: vmess
-  server: 155.117.141.6
+  server: 155.117.141.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -98,7 +94,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 09 - prime
   type: vmess
-  server: 155.117.141.15
+  server: 155.117.141.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -106,10 +102,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 10 - prime
   type: vmess
-  server: 155.117.141.15
+  server: 155.117.141.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -128,18 +124,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇳 印度 (India) 12 - prime
-  type: vmess
-  server: 155.117.141.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -156,7 +141,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 09 - prime
   - 🇮🇳 印度 (India) 10 - prime
   - 🇮🇳 印度 (India) 11 - prime
-  - 🇮🇳 印度 (India) 12 - prime
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -173,6 +157,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 09 - prime
   - 🇮🇳 印度 (India) 10 - prime
   - 🇮🇳 印度 (India) 11 - prime
-  - 🇮🇳 印度 (India) 12 - prime
 rules:
 - MATCH,PROXIES
