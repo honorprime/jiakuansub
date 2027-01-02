@@ -17,7 +17,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇹🇭 TH 02 - prime
   type: vmess
-  server: 82.110.49.6
+  server: 82.110.49.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇹🇭 TH 03 - prime
   type: vmess
   server: 82.110.49.15
@@ -59,17 +59,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇹🇭 TH 06 - prime
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -80,7 +69,6 @@ proxy-groups:
   - 🇹🇭 TH 03 - prime
   - 🇹🇭 TH 04 - prime
   - 🇹🇭 TH 05 - prime
-  - 🇹🇭 TH 06 - prime
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -91,6 +79,5 @@ proxy-groups:
   - 🇹🇭 TH 03 - prime
   - 🇹🇭 TH 04 - prime
   - 🇹🇭 TH 05 - prime
-  - 🇹🇭 TH 06 - prime
 rules:
 - MATCH,PROXIES
